@@ -1,0 +1,4 @@
+2026-02-24 11:37:18,661 - INFO - --- STARTING: User EmptyName ---
+2026-02-24 11:37:30,863 - ERROR - DYNAMIC ERROR: Error: First Name is required
+2026-02-24 11:37:31,032 - INFO - Screenshot saved to: reports\run_2026-02-24_11-31-42\errors\checkout_fail_missing_1771913250.png
+2026-02-24 11:37:31,033 - INFO - Terminating current row and moving to next...

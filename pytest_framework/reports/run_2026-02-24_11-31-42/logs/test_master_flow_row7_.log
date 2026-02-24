@@ -1,0 +1,4 @@
+2026-02-24 11:37:36,273 - INFO - --- STARTING: User firstname ---
+2026-02-24 11:37:48,588 - ERROR - DYNAMIC ERROR: Error: Last Name is required
+2026-02-24 11:37:48,746 - INFO - Screenshot saved to: reports\run_2026-02-24_11-31-42\errors\checkout_fail_firstname_1771913268.png
+2026-02-24 11:37:48,747 - INFO - Terminating current row and moving to next...
